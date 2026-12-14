@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{ --accent:#323e67; --paper:#faf8f3; --ink:#1c1e1c; --sub:#6e706e; --hair:#e4e1d9; }
+:root{ --accent:#bf4b78; --accent-ink:#a53c66; --paper:#faf8f3; --ink:#1c1e1c; --sub:#6e706e; --hair:#e4e1d9; }
 *{margin:0;padding:0;box-sizing:border-box}
 body{
   background:#e9e6de; font-family:'Noto Sans KR',sans-serif; color:var(--ink);
@@ -37,10 +37,10 @@ body{
 .hint{text-align:center; font-size:13px; color:var(--sub); margin-top:11px}
 .quick{display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-top:16px}
 .quick a{
-  border:1.5px solid var(--accent); color:var(--accent); text-decoration:none;
+  border:1.5px solid var(--accent-ink); color:var(--accent-ink); text-decoration:none;
   text-align:center; padding:12px 0; border-radius:11px; font-size:15px; font-weight:500;
 }
-.quick a:active{background:rgba(50,62,103,.08)}
+.quick a:active{background:rgba(191,75,120,.08)}
 .dl{
   display:flex; gap:10px; justify-content:center;
   padding:20px 26px 34px; border-top:1px solid var(--hair);
@@ -50,6 +50,7 @@ body{
   border:1px solid var(--hair); border-radius:9px; padding:9px 15px;
 }
 .dl a:active{background:#f1eee6}
+a:focus-visible{outline:3px solid var(--ink); outline-offset:3px}
 </style>
 </head>
 <body>
@@ -58,7 +59,7 @@ body{
        alt="김요안 명함 앞면 — 민음사 출판 그룹 마케팅부">
 
   <div class="pad">
-    <a class="save" href="kimyoan.vcf" download="김요안_민음사.vcf">📇 연락처 저장하기</a>
+    <a class="save" href="kimyoan.vcf" download="김요안_민음사.vcf">연락처 저장하기</a>
     <p class="hint">버튼을 누르면 연락처에 바로 추가됩니다</p>
     <div class="quick">
       <a href="tel:010-9434-2269">전화</a>
